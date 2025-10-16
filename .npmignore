@@ -1,0 +1,28 @@
+# Source files
+src/
+tsconfig.json
+
+# Development files
+node_modules/
+*.log
+.DS_Store
+
+# Git files
+.git/
+.gitignore
+
+# Documentation (optional - remove if you want to include)
+examples/
+
+# Test files
+*.test.ts
+*.spec.ts
+test/
+tests/
+__tests__/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
