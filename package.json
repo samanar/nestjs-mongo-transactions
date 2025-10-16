@@ -1,6 +1,6 @@
 {
   "name": "nestjs-mongo-transactions",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "A simple and powerful NestJS package for handling MongoDB transactions with Mongoose using the @Transaction decorator and AsyncLocalStorage",
   "keywords": [
     "nestjs",
